@@ -1,0 +1,45 @@
+@font-face{font-family:Cinzel;src:url(cinzel.ttf)}
+@font-face{font-family:Viaoda;src:url(viaoda.ttf)}
+.golden{--green:#804514;--tint:#fcf0e9;--ink:#37211c}
+.golden .brand{color:#774014}
+.golden #stage canvas,.golden #stage:has(#loading:not([hidden])):before{background-image:url(golden.jpg?v=5)}
+.golden #preview{background:#f3f0ec}
+.golden #controller{width:min(100%,705px);padding:12px 16px}
+.golden #chapters{overflow-x:auto;position:relative;gap:5px;scrollbar-width:thin;padding:2px 0}
+.golden #chapters button{height:71px;flex:1 0 64px;flex-direction:column;font-size:11.5px;gap:4px;padding:3px;color:#54463d;background:#f9f8f6;border-radius:8px}
+.golden #chapters i{display:block;height:40px;width:27px;background-image:url(golden-thumbs.jpg?v=8);background-size:800% auto}
+.golden #chapters button.on{border-color:#bd8b72;color:var(--green);background:var(--tint)}
+.golden nav{gap:9px;padding-inline:5%}
+.golden nav button{font-size:14px}
+.golden input[type=date],.golden select{appearance:auto;width:100%;min-width:0;box-sizing:border-box;display:block;margin-top:7px;height:44px;padding:0 10px;background:white;border-radius:8px;color:var(--ink);font:16px Arial,sans-serif;border:1px solid #cfd7d4}
+.golden select{cursor:pointer}
+.golden #period,.golden #dateHint{margin-top:-8px;color:#7b4229}
+.golden #panel details+.row{margin-top:20px}
+.golden .primary:hover,.golden .round:hover{background:#57280e}
+.golden input:focus{outline-color:#c0876c}
+.golden #panel{scrollbar-width:thin}
+@media(max-width:760px){
+.golden #controller{padding:6px 10px}
+.golden #chapters button{flex:0 0 auto;padding:0 9px;height:32px;font-size:12px}
+.golden #chapters i{display:none}
+.golden nav{gap:4px;padding-inline:4%}
+.golden nav button{font-size:13px}
+.golden #chapters{scrollbar-width:none}
+}
+@font-face{font-family:Kaushan;src:url(kaushan.ttf)}
+.golden .upload{display:flex;align-items:center;gap:18px;margin:12px 0 18px;border-radius:12px;background:#f8f4ee;padding:12px}
+.golden .upload img{object-fit:contain;width:68px;height:82px;border-radius:7px;background:#ead8c0}
+.golden .upload div{display:flex;align-items:flex-start;gap:5px;flex-direction:column}
+.golden .upload div .reset{height:28px;padding:0;color:var(--green);font-size:13px}
+.golden #canvas.editPhoto{cursor:move;touch-action:none}
+.golden #panel .row>*{min-width:0}
+.golden .jump{width:100%;margin:7px 0 14px}
+.golden nav{gap:4px}
+.golden #preview:fullscreen{background:#1d130b}
+.golden details a.jump{display:block;padding:12px;border:1px solid #d8c9bc;text-align:center;color:#7a4016;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px}
+.golden .photoTools{display:flex;gap:6px 12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:-4px 0 17px}
+.golden .photoTools a,.golden .photoTools button{font:600 13px/1.4 Arial,sans-serif;color:var(--green);padding:4px 0;height:auto;background:transparent;border:0;text-decoration:underline;text-underline-offset:3px}
+.golden .photoTools :hover{color:#4d2107}
+
+.golden .source-link{display:inline-block;color:#814617;font-size:14px;font-weight:600;text-underline-offset:3px;margin:-3px 0 20px}
+.golden #field-animation{color:#65360f;font-weight:600;background:#fff9ef;border-color:#cba77a}

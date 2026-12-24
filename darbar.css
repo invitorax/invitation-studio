@@ -1,0 +1,28 @@
+@font-face{font-family:Cinzel;src:url(cinzel.ttf)}
+@font-face{font-family:Viaoda;src:url(viaoda.ttf)}
+.darbar{--green:#7f2929;--tint:#fcf0e9;--ink:#37211c}
+.darbar .brand{color:#742927}
+.darbar #stage canvas,.darbar #stage:has(#loading:not([hidden])):before{background-image:url(darbar.jpg)}
+.darbar #preview{background:#f3f0ec}
+.darbar #controller{width:min(100%,705px);padding:12px 16px}
+.darbar #chapters{overflow-x:auto;position:relative;gap:5px;scrollbar-width:thin;padding:2px 0}
+.darbar #chapters button{height:71px;flex:1 0 64px;flex-direction:column;font-size:11.5px;gap:4px;padding:3px;color:#54463d;background:#f9f8f6;border-radius:8px}
+.darbar #chapters i{display:block;height:40px;width:27px;background-image:url(darbar-thumbs.jpg);background-size:900% auto}
+.darbar #chapters button.on{border-color:#bd8b72;color:var(--green);background:var(--tint)}
+.darbar nav{gap:9px;padding-inline:5%}
+.darbar nav button{font-size:14px}
+.darbar input[type=date],.darbar select{appearance:auto;width:100%;min-width:0;box-sizing:border-box;display:block;margin-top:7px;height:44px;padding:0 10px;background:white;border-radius:8px;color:var(--ink);font:16px Arial,sans-serif;border:1px solid #cfd7d4}
+.darbar select{cursor:pointer}
+.darbar #period,.darbar #dateHint{margin-top:-8px;color:#7b4229}
+.darbar #panel details+.row{margin-top:20px}
+.darbar .primary:hover,.darbar .round:hover{background:#552421}
+.darbar input:focus{outline-color:#c0876c}
+.darbar #panel{scrollbar-width:thin}
+@media(max-width:760px){
+.darbar #controller{padding:6px 10px}
+.darbar #chapters button{flex:0 0 auto;padding:0 9px;height:32px;font-size:12px}
+.darbar #chapters i{display:none}
+.darbar nav{gap:4px;padding-inline:4%}
+.darbar nav button{font-size:13px}
+.darbar #chapters{scrollbar-width:none}
+}

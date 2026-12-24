@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invitation Studio · Video templates</title>
+<link rel="stylesheet" href="style.css?v=4">
+<style>
+body{background:#faf9f6;color:#193e34;min-height:100vh}
+header{height:74px;background:#fffefb;padding:0 max(5vw,24px);justify-content:space-between;border-color:#e6e5de}
+header .brand{display:flex}
+#open{border-color:#d3ddd8;color:#184c3d;background:transparent}
+#open:hover{background:var(--tint)}
+main{width:min(1220px,91%);margin:auto;display:flex;align-items:center;justify-content:center;gap:clamp(40px,6vw,98px);height:auto;min-height:calc(100svh - 74px);padding:44px 0 60px}
+.intro{flex:0 1 340px}
+h1{font:400 clamp(56px,5.7vw,85px)/.94 Card,Georgia,serif;letter-spacing:-.048em;margin:25px 0}
+em{font-weight:400;color:#386955}
+.intro p{font-size:16px;line-height:1.65;max-width:290px;margin:0;color:#586a61}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:11px;text-transform:uppercase;letter-spacing:.18em;font-weight:600;color:#7f6946}
+.eyebrow:before{content:'';width:35px;border-top:1px solid #bda476}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,42px);flex:0 1 min(695px,74vh)}
+.card{display:block;border:none;height:auto;border-radius:16px;padding:0;min-width:0}
+.cover{display:block;position:relative;overflow:hidden;border-radius:15px;background:#e9ede7;box-shadow:0 6px 24px #27382b12,0 1px 4px #35474008;isolation:isolate}
+img{display:block;width:100%;height:auto;aspect-ratio:9/16;transition:transform .6s}
+.time{position:absolute;right:12px;bottom:12px;background:#182923c9;border-radius:6px;padding:6px 9px;color:white;font:12px Arial,sans-serif;letter-spacing:.03em}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:17px 1px 0}
+.title{font:700 clamp(23px,2vw,30px)/1.16 Card,Georgia,serif;letter-spacing:-.035em}
+.edit{font-size:13px;color:#566c61;display:block;margin-top:5px}
+.arrow{flex:none;display:flex;justify-content:center;align-items:center;border:1px solid #ced8d0;width:42px;height:42px;border-radius:50%;transition:all .25s}
+.card:is(:hover,:focus-visible) .arrow{background:var(--green);color:white;border-color:var(--green)}
+@media(prefers-reduced-motion:no-preference){.card:is(:hover,:focus-visible) img{transform:scale(1.027)}}
+@media(max-width:950px){
+main{display:block;padding:32px 0;min-height:auto}.intro{text-align:center;margin:0 auto 28px}.eyebrow{display:none}h1{margin:0 0 12px;font-size:clamp(38px,7vw,58px)}.intro p{margin:auto;max-width:490px;font-size:15px}.gallery{max-width:590px;margin:auto}.brand svg{display:flex!important}
+}
+@media(max-width:600px){
+header{padding:0 4%;height:62px}header .brand{font-size:21px}#open{font-size:13px;padding:0 9px;height:34px}
+main{width:92%;padding:31px 0 26px}.intro p{font-size:14px;max-width:330px;line-height:1.5}
+.gallery{gap:14px}.meta{margin-top:12px;align-items:flex-start;position:relative}.arrow{height:22px;width:22px;position:absolute;bottom:-3px;right:0;border:0}.arrow svg{width:16px}.title{font-size:clamp(18px,5.2vw,24px)}.edit{font-size:12px;margin-top:7px}.time{font-size:11px;bottom:7px;right:7px;padding:4px 6px}.cover{border-radius:11px}
+}
+@media(max-width:355px){header .brand svg,#open svg{display:none!important}.intro h1{font-size:34px}.gallery{gap:10px}}
+
+@media(min-width:901px){
+main{width:min(1210px,91%,147vh);display:block;padding:clamp(23px,4.5vh,60px) 0 45px;min-height:0}
+.intro{text-align:center;margin:0 auto clamp(22px,3.6vh,40px)}
+.eyebrow{display:none}
+.intro p{margin:auto;max-width:780px;font-size:15px}
+h1{font-size:clamp(47px,6.8vh,76px);margin:0 0 12px}
+.gallery{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none;gap:clamp(20px,2vw,34px)}
+.title{font-size:clamp(22px,2.1vw,30px)}
+.arrow{width:35px;height:35px}
+}
+@media(max-width:1020px) and (min-width:901px){.arrow{display:none}}
+@media(max-width:900px){.gallery{row-gap:28px;max-width:660px}}
+
+@media(min-width:1051px){
+main{width:min(1480px,93%,182vh)}
+.gallery{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(16px,1.65vw,30px)}
+.title{font-size:clamp(21px,1.8vw,30px)}.arrow{width:30px;height:30px}
+}
+@media(min-width:701px) and (max-width:1050px){.gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 22px;max-width:810px;margin:auto}.card{flex:0 1 calc((100% - 44px)/3)}.title{font-size:21px}.arrow{width:28px;height:28px}}
+@media(max-width:700px){.gallery .card:last-child{grid-column:1 / -1;width:calc((100% - 14px)/2);justify-self:center}}
+@media(max-width:400px){.meta .arrow{display:none}.edit{font-size:11px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true" width="37" height="37" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 31C7 26 1 18 3 8c11 2 17 11 15 23ZM18 31C29 26 35 18 33 8c-11 2-17 11-15 23ZM18 30C8 20 11 9 18 2c7 7 10 18 0 28Z"/><path d="M2 21Q7 32 18 31Q29 32 34 21"/></svg>Invitation Studio</div>
+<button id="open" class="outline"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 19V5h7l2 3h9v11H3ZM3 11h18"/></svg>Open project</button><input type="file" accept=".json" id="file" hidden></header>
+<main>
+<section class="intro"><div class="eyebrow">Video invitations</div>
+<h1>Choose a <em>template</em></h1>
+<p>Personalise the names, initials and event details. Export your invitation as a Full HD vertical video.</p>
+</section>
+<section class="gallery" aria-label="Invitation templates">
+<a class="card" href="golden.html" data-format="invitationStudio.Golden.1">
+<span class="cover"><img src="golden.jpg?v=5" width="810" height="1440" alt="Couple in a sunlit palace with falling petals"><span class="time">0:39</span></span>
+<span class="meta"><span><span class="title">Golden Vows</span><span class="edit">Edit in English</span></span><span class="arrow"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></span>
+</a>
+<a class="card" href="kannada.html">
+<span class="cover"><img src="kannada.jpg" width="810" height="1440" alt="Kannada save the date in a golden palace"><span class="time">0:39</span></span>
+<span class="meta"><span><span class="title">Golden Vows</span><span class="edit">Edit in Kannada</span></span><span class="arrow"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></span>
+</a>
+<a class="card" href="darbar.html" data-format="invitationStudio.Darbar.1">
+<span class="cover"><img src="darbar.jpg" width="810" height="1440" alt="Royal wedding invitation with a gold tree, a peacock and an ornate pavilion"><span class="time">1:43</span></span>
+<span class="meta"><span><span class="title">Royal Darbar</span><span class="edit">Edit template</span></span><span class="arrow"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></span>
+</a>
+<a class="card" href="garden.html" data-format="invitationStudio.Garden.1">
+<span class="cover"><img src="garden.jpg" width="810" height="1440" alt="Walima invitation with a couple walking towards a sunlit garden pavilion"><span class="time">0:30</span></span>
+<span class="meta"><span><span class="title">Garden Walima</span><span class="edit">Edit template</span></span><span class="arrow"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></span>
+</a>
+<a class="card" href="peacock.html" data-format="invitationStudio.JA.1">
+<span class="cover"><img src="palace.jpg" width="810" height="1440" alt="Illustrated engagement invitation with two palace balconies and peacock initials"><span class="time">0:32</span></span>
+<span class="meta"><span><span class="title">Peacock Palace</span><span class="edit">Edit template</span></span><span class="arrow"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></span>
+</a>
+</section>
+</main>
+<div role="alert" id="note" hidden>Choose a project file saved from Invitation Studio.</div>
+<script>
+const file=document.getElementById('file')
+document.getElementById('open').onclick=()=>file.click()
+file.onchange=async()=>{
+ try{
+ const data=JSON.parse(await file.files[0].text())
+ const card=Array.from(document.querySelectorAll('.card')).find(el=>el.dataset.format===data.format)
+ if(!data.format||!card||!data.edits||typeof data.edits!=='object')throw Error()
+ sessionStorage.setItem('import.'+data.format,JSON.stringify(data.edits))
+ location.assign(card.href)
+ }catch{document.getElementById('note').hidden=false;setTimeout(()=>document.getElementById('note').hidden=true,4500)}
+ finally{file.value=''}
+}
+</script>
+</body></html>
