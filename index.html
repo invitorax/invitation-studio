@@ -51,14 +51,27 @@ h1{font-size:clamp(47px,6.8vh,76px);margin:0 0 12px}
 @media(max-width:1020px) and (min-width:901px){.arrow{display:none}}
 @media(max-width:900px){.gallery{row-gap:28px;max-width:660px}}
 
-@media(min-width:1051px){
+@media(min-width:1230px){
 main{width:min(1480px,93%,182vh)}
-.gallery{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(16px,1.65vw,30px)}
+.gallery{grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(16px,1.65vw,30px)}
 .title{font-size:clamp(21px,1.8vw,30px)}.arrow{width:30px;height:30px}
 }
-@media(min-width:701px) and (max-width:1050px){.gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 22px;max-width:810px;margin:auto}.card{flex:0 1 calc((100% - 44px)/3)}.title{font-size:21px}.arrow{width:28px;height:28px}}
-@media(max-width:700px){.gallery .card:last-child{grid-column:1 / -1;width:calc((100% - 14px)/2);justify-self:center}}
+@media(min-width:701px) and (max-width:1229px){.gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 22px;max-width:990px;margin:auto}.card{flex:0 1 calc((100% - 44px)/3)}.title{font-size:21px}.arrow{width:28px;height:28px}}
+
 @media(max-width:400px){.meta .arrow{display:none}.edit{font-size:11px}}
+@media(min-width:1230px){.gallery{gap:18px}.title{font-size:clamp(20px,1.55vw,25px)}.arrow{width:25px;height:25px}.arrow svg{width:16px}.meta{gap:2px}.gallery .card{min-width:0}}
+@media(min-width:701px) and (max-width:1229px){.gallery .card:last-child{flex-basis:calc((100% - 44px)/3)}}
+@media(min-width:701px){.gallery .card:last-child{margin-inline:auto}}
+@media(max-width:420px){.title{font-size:17px}.meta .arrow{display:none}}
+
+@media(min-width:1051px){
+main{max-width:1210px}
+.gallery{max-width:none;display:flex;flex-wrap:wrap;gap:34px 24px;justify-content:center;margin:auto}
+.gallery .card,.gallery .card:last-child{flex:0 1 calc(25% - 18px);margin:0}
+.meta{margin-top:13px}.title{font-size:clamp(22px,1.9vw,28px)}.arrow{width:33px;height:33px}
+}
+@media(min-width:701px) and (max-width:1050px){.gallery .card:last-child{margin:0}}
+@media(max-width:700px){.gallery .card:last-child{width:calc((100% - 14px)/2);grid-column:1/-1;justify-self:center}}
 </style>
 </head>
 <body>
@@ -70,6 +83,14 @@ main{width:min(1480px,93%,182vh)}
 <p>Personalise the names, initials and event details. Export your invitation as a Full HD vertical video.</p>
 </section>
 <section class="gallery" aria-label="Invitation templates">
+<a class="card" href="palm.html" data-format="invitationStudio.Palm.1">
+<span class="cover"><img src="palm.jpg" width="810" height="1440" alt="A couple in a floral convertible surrounded by palms"><span class="time">0:15</span></span>
+<span class="meta"><span><span class="title">Palm Avenue</span><span class="edit">Edit template</span></span><span class="arrow"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></span>
+</a>
+<a class="card" href="express.html" data-format="invitationStudio.Express.1">
+<span class="cover"><img src="express.jpg" width="810" height="1440" alt="A couple boarding a maroon wedding train"><span class="time">0:19</span></span>
+<span class="meta"><span><span class="title">Wedding Express</span><span class="edit">Edit template</span></span><span class="arrow"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></span>
+</a>
 <a class="card" href="golden.html" data-format="invitationStudio.Golden.1">
 <span class="cover"><img src="golden.jpg?v=5" width="810" height="1440" alt="Couple in a sunlit palace with falling petals"><span class="time">0:39</span></span>
 <span class="meta"><span><span class="title">Golden Vows</span><span class="edit">Edit in English</span></span><span class="arrow"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></span>
